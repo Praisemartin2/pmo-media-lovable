@@ -130,7 +130,7 @@ export default function Photography() {
           <p className="eyebrow">Founding offer</p>
           <h2 style={{ fontSize: "2rem", marginTop: ".5rem" }}>5 of 5 founding slots remaining</h2>
           <p className="muted" style={{ marginTop: ".75rem", maxWidth: "52rem" }}>
-            Book listing photos at the regular rate and the 360 tour + Zillow setup are free (≈$200 value) while we
+            Book listing photos at the regular rate and the 360 tour + Zillow setup are free ($204 value) while we
             build our portfolio. First apartment community: Community Launch Kit $649 instead of $849. Portfolio
             permission agreed in writing before the shoot; regular-rate booking without the offer is always available.
           </p>

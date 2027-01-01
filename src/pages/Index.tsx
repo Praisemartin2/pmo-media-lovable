@@ -70,7 +70,7 @@ export default function Index(){
     <section id="contact" className="band"><div className="wrap">
       <p className="eyebrow">Founding offer — 5 of 5 slots remaining</p>
       <h2 style={{fontSize:"2.4rem",marginTop:".5rem"}}>Book listing photos, get the 360 tour + Zillow setup free.</h2>
-      <p className="muted" style={{margin:"1rem 0",maxWidth:"52rem"}}>About $200 in value, in exchange for portfolio permission agreed in writing before the shoot. Regular-rate booking without the offer is always available.</p>
+      <p className="muted" style={{margin:"1rem 0",maxWidth:"52rem"}}>$204 in value, in exchange for portfolio permission agreed in writing before the shoot. Regular-rate booking without the offer is always available.</p>
       <p style={{display:"flex",gap:".75rem",flexWrap:"wrap"}}>
         <Link className="btn" to="/photography#check-availability" style={{background:"#c9a45c",borderColor:"#c9a45c",color:"#111"}}>Check availability</Link>
         <a className="btn" href="mailto:praise@pmo-media.com">praise@pmo-media.com</a>
