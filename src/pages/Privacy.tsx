@@ -15,7 +15,7 @@ export default function Privacy(){
         <p>When you submit the photography availability form, a contact or brief form, or a Meta (Facebook/Instagram) lead form for PMO Media, we receive what you choose to provide: typically your name, email, phone number, property area or address, property size, package of interest, preferred date, and any notes. If you book a shoot, we also collect the details needed to schedule, shoot, deliver media, and invoice you.</p>
       </S>
       <S t="Where it goes">
-        <p>Website form submissions are delivered by email to <a href={`mailto:${EMAIL}`}>{EMAIL}</a> using FormSubmit (formsubmit.co), a third-party form-to-email relay governed by its own privacy policy, or through your own email client if you use the email fallback link. Inquiries are entered into PMO Media's customer relationship management (CRM) system so we can reply, quote, book, and follow up. Meta lead-form submissions reach us through Meta's platform under Meta's policies.</p>
+        <p>Website form submissions are delivered by email to PMO Media using FormSubmit (formsubmit.co), a third-party form-to-email relay governed by its own privacy policy, or through your own email client if you use the email fallback link. Inquiries are entered into PMO Media's customer relationship management (CRM) system so we can reply, quote, book, and follow up. Meta lead-form submissions reach us through Meta's platform under Meta's policies.</p>
       </S>
       <S t="Payments">
         <p>Deposits and balances are paid through Stripe payment links or invoices. Stripe processes your payment details under Stripe's privacy policy; PMO Media does not receive or store your full card number.</p>

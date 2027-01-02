@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { SEO } from "@/components/shared/SEO";
 
 const LEAD_EMAIL = "praise@pmo-media.com";
+// FormSubmit endpoint: praise@pmo-media.com activation mail is unreachable (mailbox not connected), so leads route to the monitored PMO Gmail until praise@ is activated, then swap this one line.
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/praisemartin2@gmail.com";
 
 const css = `
 .pmo{background:#fff;color:#111;font-family:Inter,system-ui,sans-serif}
@@ -78,13 +80,13 @@ export default function Photography() {
     setFormError("");
     setStatus("sending");
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${LEAD_EMAIL}`, {
+      const res = await fetch(FORM_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           _subject: `Photography lead (CRM intake) — ${form.name} — ${form.pkg}`,
           _template: "table",
-          _captcha: "false",
+          _captcha: "false", _honey: "",
           _replyto: form.email,
           Source: "pmo-media.com/photography",
           Name: form.name, Email: form.email, Phone: form.phone,
